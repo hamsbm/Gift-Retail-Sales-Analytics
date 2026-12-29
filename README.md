@@ -98,7 +98,7 @@ The dashboard allows users to explore business performance across different citi
 
 ## Dashboard Preview
 
-![Gift & Retail Sales Analytics Dashboard](Dashboard.png)
+![Gift & Retail Sales Analytics Dashboard](Gift-Retail-Sales-Analytics.png)
 
 ## Business Value
 
