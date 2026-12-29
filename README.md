@@ -121,6 +121,4 @@ By combining analytical techniques with interactive visualizations, the dashboar
 
 This is an independent portfolio project created for educational and analytical purposes. It is not affiliated with or endorsed by any commercial organization.
 
-## Developer
 
-**Hams Nasser Binmahfooz**
